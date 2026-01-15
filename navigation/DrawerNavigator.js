@@ -1,9 +1,9 @@
 import { createDrawerNavigator } from '@react-navigation/drawer';
 import DashboardScreen from '../screens/DashboardScreen';
-import DailyRecordScreen from '../screens/DailyRecordScreen';
-import AboutScreen from '../screens/AboutScreen';
+import MedicineScreen from '../screens/MedicineScreen';
+import NurseScreen from '../screens/NurseScreen';
 import CustomDrawer from './CustomDrawer';
-import SettingsScreen from '../screens/SettingsScreen';
+import PatientScreen from '../screens/PatientScreen';
 
 const Drawer = createDrawerNavigator();
 
@@ -11,9 +11,9 @@ export default function DrawerNavigator() {
   return (
     <Drawer.Navigator drawerContent={(props) => <CustomDrawer {...props} />}>
       <Drawer.Screen name="Home" component={DashboardScreen} />
-      <Drawer.Screen name="Log Attendance" component={DailyRecordScreen} />
-      <Drawer.Screen name="About" component={AboutScreen} />
-      <Drawer.Screen name="Settings" component={SettingsScreen} />
+      <Drawer.Screen name="All Medicines" component={MedicineScreen} />
+      <Drawer.Screen name="Nurse" component={NurseScreen} />
+      <Drawer.Screen name="Patient" component={PatientScreen} />
     </Drawer.Navigator>
   );
 }

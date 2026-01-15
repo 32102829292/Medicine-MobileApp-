@@ -2,7 +2,7 @@ import { DrawerContentScrollView, DrawerItem } from '@react-navigation/drawer';
 
 export default function CustomDrawer(props) {
   const handleLogout = () => {
-    props.navigation.replace("Login");   // Go back to Login
+    props.navigation.replace("Login");
   };
 
   return (
@@ -14,21 +14,20 @@ export default function CustomDrawer(props) {
       />
 
       <DrawerItem 
-        label="Log Attendance"
-        onPress={() => props.navigation.navigate("Log Attendance")}
+        label="All Medicines"
+        onPress={() => props.navigation.navigate("All Medicines")}
       />
 
       <DrawerItem 
-        label="About"
-        onPress={() => props.navigation.navigate("About")}
+        label="All Nurses"
+        onPress={() => props.navigation.navigate("Nurse")}
       />
 
       <DrawerItem 
-        label="Settings"
-        onPress={() => props.navigation.navigate("About")}
+        label="Patient"
+        onPress={() => props.navigation.navigate("Patient")}
       />
 
-      {/* Logout Button */}
       <DrawerItem 
         label="Logout"
         onPress={handleLogout}
